@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: #161616;
+    background-color: #f8f7f4;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* A4 Portrait Monograph & Print Architecture */
+.a4-desk {
+  background-color: #ebebeb;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.a4-page {
+  width: 210mm;
+  height: 297mm;
+  background-color: #ffffff;
+  margin: 10mm auto;
+  padding: 20mm 22mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  page-break-after: always;
+  break-after: page;
+}
+
+.a4-page:last-child {
+  page-break-after: auto;
+  break-after: auto;
+}
+
+.a4-cover {
+  padding: 26mm 24mm;
+}
+
+@media screen and (max-width: 840px) {
+  .a4-page-wrapper {
+    width: 100%;
+    overflow-x: hidden;
+    padding: 0 12px;
+  }
+
+  .a4-page {
+    zoom: 0.76;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .a4-page {
+    zoom: 0.44;
+  }
+}
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .a4-desk {
+    background: none !important;
+    padding: 0 !important;
+  }
+
+  .a4-page-wrapper {
+    overflow: visible !important;
+    padding: 0 !important;
+  }
+
+  .a4-page {
+    margin: 0 !important;
+    box-shadow: none !important;
+  }
+}
