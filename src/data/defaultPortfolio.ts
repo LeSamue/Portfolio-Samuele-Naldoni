@@ -103,8 +103,32 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
         'La struttura sospesa occupa il silenzio di un piano aperto: un unico accento di rosso evoca una presenza appena allontanata.',
     },
     {
-      id: 'carta-6',
+      id: 'carta-10',
       accessionNumber: 'SN-2026-06',
+      series: 'carta',
+      title: 'Sedia con palloncino rosso',
+      year: '2026',
+      medium: 'Inchiostro e acquerello su carta',
+      dimensions: '29,7 × 21 cm (A4)',
+      imageUrl: '/assets/portfolio-2026/carta-10-sedia-palloncino.webp',
+      curatorialNote:
+        'Al centro di una prospettiva aperta e spoglia, una sedia vuota trattiene un palloncino rosso: un contrappunto silenzioso tra assenza, attesa e leggerezza.',
+    },
+    {
+      id: 'carta-11',
+      accessionNumber: 'SN-2026-07',
+      series: 'carta',
+      title: 'Albero nel vento',
+      year: '2026',
+      medium: 'Inchiostro e acquerello su carta',
+      dimensions: '29,7 × 21 cm (A4)',
+      imageUrl: '/assets/portfolio-2026/carta-11-albero-vento.webp',
+      curatorialNote:
+        'Un albero solitario si piega lungo la linea di un colle tratteggiato a penna, mentre un unico frutto rosso posato sull’erba concentra il peso visivo della scena.',
+    },
+    {
+      id: 'carta-6',
+      accessionNumber: 'SN-2026-08',
       series: 'carta',
       title: 'Ritratto in abito scuro',
       year: '2026',
@@ -116,7 +140,7 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
     },
     {
       id: 'carta-7',
-      accessionNumber: 'SN-2026-07',
+      accessionNumber: 'SN-2026-09',
       series: 'carta',
       title: 'Studio di busto su fondo cremisi',
       year: '2026',
@@ -128,7 +152,7 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
     },
     {
       id: 'carta-8',
-      accessionNumber: 'SN-2026-08',
+      accessionNumber: 'SN-2026-10',
       series: 'carta',
       title: 'Soglia del volto',
       year: '2026',
@@ -140,7 +164,7 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
     },
     {
       id: 'carta-9',
-      accessionNumber: 'SN-2026-09',
+      accessionNumber: 'SN-2026-11',
       series: 'carta',
       title: 'Tensione (studio espressivo)',
       year: '2026',
@@ -152,7 +176,7 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
     },
     {
       id: 'foto-1',
-      accessionNumber: 'SN-2026-10',
+      accessionNumber: 'SN-2026-12',
       series: 'fotografia',
       title: 'Attraversamento nella bruma',
       year: '2026',
@@ -164,7 +188,7 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
     },
     {
       id: 'foto-2',
-      accessionNumber: 'SN-2026-11',
+      accessionNumber: 'SN-2026-13',
       series: 'fotografia',
       title: 'Orizzonte sospeso',
       year: '2026',
@@ -176,7 +200,7 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
     },
     {
       id: 'foto-3',
-      accessionNumber: 'SN-2026-12',
+      accessionNumber: 'SN-2026-14',
       series: 'fotografia',
       title: 'Processione nel bianco',
       year: '2026',
@@ -188,7 +212,7 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
     },
     {
       id: 'foto-4',
-      accessionNumber: 'SN-2026-13',
+      accessionNumber: 'SN-2026-15',
       series: 'fotografia',
       title: 'Deriva di luce sull’erba',
       year: '2026',
@@ -200,7 +224,7 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
     },
     {
       id: 'foto-5',
-      accessionNumber: 'SN-2026-14',
+      accessionNumber: 'SN-2026-16',
       series: 'fotografia',
       title: 'Verticale nel bosco',
       year: '2026',
@@ -212,7 +236,7 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
     },
     {
       id: 'foto-6',
-      accessionNumber: 'SN-2026-15',
+      accessionNumber: 'SN-2026-17',
       series: 'fotografia',
       title: 'Tracce notturne',
       year: '2026',

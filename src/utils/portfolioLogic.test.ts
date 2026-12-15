@@ -12,12 +12,12 @@ import {
 
 test('filterArtworks returns all or filtered series works', () => {
   const all = filterArtworks(DEFAULT_PORTFOLIO_DATA.artworks, 'tutte');
-  assert.equal(all.length, 15);
+  assert.equal(all.length, 17);
   assert.ok(all.every((item) => item.year === '2026'));
   assert.ok(all.every((item) => item.dimensions.includes('A4')));
 
   const paper = filterArtworks(DEFAULT_PORTFOLIO_DATA.artworks, 'carta');
-  assert.equal(paper.length, 9);
+  assert.equal(paper.length, 11);
   assert.ok(paper.every((item) => item.series === 'carta'));
 
   const photo = filterArtworks(DEFAULT_PORTFOLIO_DATA.artworks, 'fotografia');
@@ -38,16 +38,16 @@ test('getAdjacentArtwork cycles circularly forward and backward', () => {
 
 test('buildA4Pages constructs ordered monograph pages with zero-padded page numbers', () => {
   const pages = buildA4Pages(DEFAULT_PORTFOLIO_DATA);
-  // Cover (1) + Statement (1) + 2 series intros (2) + 15 artworks + CV (1) + Contacts (1) = 21 pages
-  assert.equal(pages.length, 21);
+  // Cover (1) + Statement (1) + 2 series intros (2) + 17 artworks + CV (1) + Contacts (1) = 23 pages
+  assert.equal(pages.length, 23);
   assert.equal(pages[0].kind, 'cover');
   assert.equal(pages[0].formattedPage, '01');
   assert.equal(pages[1].kind, 'statement');
   assert.equal(pages[2].kind, 'series-intro');
   assert.equal(pages[3].kind, 'artwork');
-  assert.equal(pages[19].kind, 'cv');
-  assert.equal(pages[20].kind, 'contacts');
-  assert.equal(pages[20].formattedPage, '21');
+  assert.equal(pages[21].kind, 'cv');
+  assert.equal(pages[22].kind, 'contacts');
+  assert.equal(pages[22].formattedPage, '23');
 });
 
 test('validateArtworkInput rejects missing required fields and accepts valid input', () => {
@@ -83,7 +83,7 @@ test('parsePortfolioStorage safely restores serialized data and falls back on co
 
   const recovered = parsePortfolioStorage('{bad json', DEFAULT_PORTFOLIO_DATA);
   assert.equal(recovered.portfolioYear, '2026');
-  assert.equal(recovered.artworks.length, 15);
+  assert.equal(recovered.artworks.length, 17);
 });
 
 test('portfolio profile contains authentic exhibitions/book/contacts without excluded jobs', () => {
