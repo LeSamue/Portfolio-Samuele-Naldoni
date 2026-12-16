@@ -6,7 +6,7 @@ import {
   SeriesId,
 } from '../types/portfolio';
 
-export const PORTFOLIO_STORAGE_KEY = 'samuele_naldoni_portfolio_2026_v5';
+export const PORTFOLIO_STORAGE_KEY = 'samuele_naldoni_portfolio_2026_v6';
 
 export function filterArtworks(artworks: Artwork[], filter: SeriesFilter): Artwork[] {
   if (filter === 'tutte') {

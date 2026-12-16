@@ -127,8 +127,20 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
         'Un albero solitario si piega lungo la linea di un colle tratteggiato a penna, mentre un unico frutto rosso posato sull’erba concentra il peso visivo della scena.',
     },
     {
-      id: 'carta-6',
+      id: 'carta-12',
       accessionNumber: 'SN-2026-08',
+      series: 'carta',
+      title: 'Canale con ponte e gondola',
+      year: '2026',
+      medium: 'Inchiostro e acquerello su carta di cotone',
+      dimensions: '21 × 29,7 cm (A4)',
+      imageUrl: '/assets/portfolio-2026/carta-12-venezia-canale.webp',
+      curatorialNote:
+        'Un tratto rapido a china definisce il profilo del ponte, delle bifore e della gondola ormeggiata, mentre velature blu cobalto e riflessi ocra animano lo specchio d’acqua.',
+    },
+    {
+      id: 'carta-6',
+      accessionNumber: 'SN-2026-09',
       series: 'carta',
       title: 'Ritratto in abito scuro',
       year: '2026',
@@ -140,7 +152,7 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
     },
     {
       id: 'carta-7',
-      accessionNumber: 'SN-2026-09',
+      accessionNumber: 'SN-2026-10',
       series: 'carta',
       title: 'Studio di busto su fondo cremisi',
       year: '2026',
@@ -152,7 +164,7 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
     },
     {
       id: 'carta-8',
-      accessionNumber: 'SN-2026-10',
+      accessionNumber: 'SN-2026-11',
       series: 'carta',
       title: 'Soglia del volto',
       year: '2026',
@@ -164,7 +176,7 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
     },
     {
       id: 'carta-9',
-      accessionNumber: 'SN-2026-11',
+      accessionNumber: 'SN-2026-12',
       series: 'carta',
       title: 'Tensione (studio espressivo)',
       year: '2026',
@@ -176,7 +188,7 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
     },
     {
       id: 'foto-1',
-      accessionNumber: 'SN-2026-12',
+      accessionNumber: 'SN-2026-13',
       series: 'fotografia',
       title: 'Attraversamento nella bruma',
       year: '2026',
@@ -188,7 +200,7 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
     },
     {
       id: 'foto-2',
-      accessionNumber: 'SN-2026-13',
+      accessionNumber: 'SN-2026-14',
       series: 'fotografia',
       title: 'Orizzonte sospeso',
       year: '2026',
@@ -200,7 +212,7 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
     },
     {
       id: 'foto-3',
-      accessionNumber: 'SN-2026-14',
+      accessionNumber: 'SN-2026-15',
       series: 'fotografia',
       title: 'Processione nel bianco',
       year: '2026',
@@ -212,7 +224,7 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
     },
     {
       id: 'foto-4',
-      accessionNumber: 'SN-2026-15',
+      accessionNumber: 'SN-2026-16',
       series: 'fotografia',
       title: 'Deriva di luce sull’erba',
       year: '2026',
@@ -224,7 +236,7 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
     },
     {
       id: 'foto-5',
-      accessionNumber: 'SN-2026-16',
+      accessionNumber: 'SN-2026-17',
       series: 'fotografia',
       title: 'Verticale nel bosco',
       year: '2026',
@@ -236,7 +248,7 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
     },
     {
       id: 'foto-6',
-      accessionNumber: 'SN-2026-17',
+      accessionNumber: 'SN-2026-18',
       series: 'fotografia',
       title: 'Tracce notturne',
       year: '2026',
